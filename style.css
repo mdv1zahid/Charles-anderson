@@ -16,7 +16,7 @@ body{
     filter: brightness(50%);
     width: 100vw;
     z-index: -5;
-    height: 50em !important;
+    height: 110vh !important;
     position: relative;
 } 
 .basliq{
@@ -1077,30 +1077,30 @@ color: #0a58ca;
     padding: 30px;
      height: 100%;
      position: relative;
-}
-.services-conteynr:hover{
-    top: -5px;
-    box-shadow: 0 0 10px 5px #dddddd;
-    transition: 0.4s;
+    }
+    .services-conteynr:hover{
+        top: -5px;
+        box-shadow: 0 0 10px 5px #dddddd;
+        transition: 0.4s;
 }
 .services-content p:nth-child(1){
 font-size: 22px;
 margin-bottom: 30px;
 }
 .services-content p:nth-child(3){
-margin: 7px 0px 7px;
+    margin: 7px 0px 7px;
 }
 .services-content p:nth-child(5){
-margin: 7px 0px 7px;
+    margin: 7px 0px 7px;
 }
 .services-content p:nth-child(6){
-margin: 7px 0px 20px;
+    margin: 7px 0px 20px;
 }
 .services-content p:nth-child(7){
     cursor: pointer;
-color: #0d6efd;
-    transition: 0.4s;
-
+    color: #0d6efd;
+    transition: 10s;
+    
 }
 .my-services-conteynr{
     display: flex;
@@ -1109,15 +1109,18 @@ color: #0d6efd;
     flex-wrap: wrap;
     text-align: center;
 }
-.icon-content:hover{
-     position: relative;
-    transition: 0.4s;
-    left: -10px;
+.services-content{
+    transition: 0.7s;
 }
+.icon-content:hover{
+position: relative;
+left: -10px;
+}
+
 .icon-content:hover .fa-chevron-right{
-     position: relative;
+    position: relative;
     left: 20px;
-    transition: 0.1s;
+   
 }
 /*blog on medium*/
 #blog-on-medium{
